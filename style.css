@@ -1,0 +1,313 @@
+/* ==========================
+   BODY BACKGROUND
+========================== */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.88),
+        rgba(0,0,0,0.88)
+    ),
+    url("New folder/background2.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+    line-height:1.6;
+}
+
+/* ==========================
+   HEADER BACKGROUND
+========================== */
+
+header{
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.75)
+    ),
+    url("New folder/back1.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+    text-align:center;
+    color:white;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+nav{
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    padding:20px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00d4ff;
+}
+
+/* ==========================
+   MAIN TITLE
+========================== */
+
+header h1{
+    margin-top:120px;
+    font-size:90px;
+    text-transform:uppercase;
+    letter-spacing:6px;
+
+    text-shadow:
+        0 0 10px #000,
+        0 0 20px #000,
+        0 0 40px #000;
+}
+
+/* ==========================
+   MAIN BUTTONS
+========================== */
+
+button{
+    background:#00d4ff;
+    color:black;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:white;
+    transform:scale(1.08);
+}
+
+header button:last-of-type{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    font-size:28px;
+}
+
+/* ==========================
+   DIVIDER BEFORE TOURS
+========================== */
+
+.section-divider{
+    width:80%;
+    height:3px;
+    margin:80px auto 40px auto;
+
+    background:linear-gradient(
+        to right,
+        transparent,
+        #00d4ff,
+        transparent
+    );
+}
+
+/* ==========================
+   TOUR SECTION
+========================== */
+
+section{
+    width:85%;
+    margin:40px auto 80px auto;
+    padding:50px;
+
+    background:rgba(255,255,255,0.04);
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    box-shadow:0 0 25px rgba(0,212,255,0.15);
+}
+
+section h2{
+    text-align:center;
+    font-size:50px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:50px;
+    color:white;
+}
+
+section h2::after{
+    content:'';
+    display:block;
+    width:120px;
+    height:4px;
+    background:#00d4ff;
+    margin:15px auto;
+    border-radius:10px;
+}
+
+/* ==========================
+   TOUR ITEMS
+========================== */
+
+section div div{
+    display:grid;
+
+    grid-template-columns:
+    120px
+    180px
+    1fr
+    180px;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:22px;
+
+    margin:12px 0;
+
+    background:rgba(255,255,255,0.05);
+
+    border-bottom:1px solid rgba(255,255,255,0.15);
+
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+section div div:hover{
+    background:rgba(255,255,255,0.10);
+    transform:translateX(8px);
+}
+
+/* Date */
+
+strong{
+    color:#00d4ff;
+    font-size:18px;
+    font-weight:700;
+}
+
+/* Text */
+
+span{
+    color:#d8d8d8;
+    text-align:left;
+}
+
+/* ==========================
+   BUY TICKETS BUTTON (FIXED)
+========================== */
+
+section button{
+    background:#00d4ff;
+    color:#000;
+
+    font-size:14px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+
+    padding:12px 24px;
+
+    border:none;
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+section button:hover{
+    background:#ffffff;
+    color:#000;
+    box-shadow:0 0 15px #00d4ff;
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:black;
+    padding:40px;
+    text-align:center;
+    border-top:2px solid rgba(0,212,255,0.2);
+}
+
+footer h3{
+    color:#00d4ff;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+footer ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+footer img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+footer img:hover{
+    transform:scale(1.2);
+}
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:50px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    section div div{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    span{
+        text-align:center;
+    }
+
+    section h2{
+        font-size:36px;
+    }
+}
